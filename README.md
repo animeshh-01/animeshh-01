@@ -1,5 +1,11 @@
 # 💫 About Me:
-I'm currently working on Data Structure & Algorithms(CodeChef, Leetcode)<br>I'm looking to collaborate on Open-source projects(college-level software)<br>I'm looking for help with Web-Development(frontend & basics of backend)<br>I'm currently learning Data Science, OS, DBMS, Computer Networks.<br>Fun fact: I balance coding sessions with intense gym workouts. 
+👨‍💻 Computer Science Engineering student passionate about Software Development and building practical applications.<br>
+
+🔭 Currently working on web development projects and improving my problem-solving skills.<br>
+🌱 Learning Data Structures & Algorithms and strengthening my Computer Science fundamentals.<br>
+🤝 Open to collaborating on open-source projects and innovative software solutions.<br>
+📚 Building a strong foundation in OOP, DBMS, Operating Systems, and Computer Networks.<br>
+⚡ Beyond coding: Gym, badminton, and personal growth.
 
 ## 🌐 Socials:
 [![Instagram](https://img.shields.io/badge/Instagram-%23E4405F.svg?logo=Instagram&logoColor=white)](https://instagram.com/animeshh__) [![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white)](https://linkedin.com/in/animesh-lal-chandra-5902122b4) [![email](https://img.shields.io/badge/Email-D14836?logo=gmail&logoColor=white)](mailto:animesh2476@gmail.com) 
